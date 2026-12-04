@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/statix" alt="License" /></a>
+  <a href="https://owndata.club/projects/isp-software/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub" /></a>
 </p>
 
 <p align="center">ISP network statistics and monitoring dashboard</p>
