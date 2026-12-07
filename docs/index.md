@@ -94,6 +94,10 @@ Five tabs across the top of the app. The labels are in Spanish; [Usage](usage.md
 - [services-isp](https://github.com/GeiserX/services-isp): automates common ISP operational tasks.
 - [ScriptPoblar](https://github.com/GeiserX/ScriptPoblar): adopts a whole network of devices into CRM Control in parallel.
 
+## Support this project
+
+Hosting offers, CashPilot and direct sponsorship are on the [Support this project](support.md) page.
+
 ## License
 
 StatiX is released under the [GPL-3.0-or-later](https://github.com/GeiserX/statix/blob/main/LICENSE) license.
