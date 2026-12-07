@@ -51,7 +51,7 @@ The docs are at [geiserx.github.io/statix](https://geiserx.github.io/statix/).
 
 ## Support this project
 
-**Disclosure.** The links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+**Disclosure.** The links in the list below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan with code `ZETQINFOOMAB`, for a VPS for the dashboard, its collectors and MongoDB.
 - [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit when you move to a paid plan, to host the Shiny app and its database as managed services.
