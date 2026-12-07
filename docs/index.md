@@ -94,9 +94,9 @@ Five tabs across the top of the app. The labels are in Spanish; [Usage](usage.md
 - [services-isp](https://github.com/GeiserX/services-isp): automates common ISP operational tasks.
 - [ScriptPoblar](https://github.com/GeiserX/ScriptPoblar): adopts a whole network of devices into CRM Control in parallel.
 
-## Support this project
+## Useful tools & discounts
 
-Hosting offers, CashPilot and direct sponsorship are on the [Support this project](support.md) page.
+Looking for a VPS for the dashboard (up to 20% off), a managed host with $20 credit, or uptime alerts and a status page for your network? See [Tools & Discounts](tools.md).
 
 ## License
 
