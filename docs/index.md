@@ -1,4 +1,6 @@
 ---
+title: "ISP network dashboard in R Shiny: PPPoE, SNMP, and HotSpot"
+description: "R Shiny dashboard graphing ISP PPPoE sessions, upstream SNMP traffic, and MikroTik/UniFi HotSpot users from FreeRADIUS, SNMP, and RouterOS into MongoDB."
 hide:
   - navigation
 ---

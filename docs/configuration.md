@@ -1,3 +1,8 @@
+---
+title: "Configure paths, RADIUS, SNMP, RouterOS, UniFi, and MongoDB"
+description: "File-and-line reference for hardcoded settings: install directory, FreeRADIUS MySQL queries, SNMP OIDs, RouterOS API port 8728, UniFi, and MongoDB."
+---
+
 # Configuration
 
 StatiX has no configuration file. Every setting is a value written into a script, and this page lists where each one is. Line numbers are for the current `main`. `scriptServicioBBDDHSdelay.R` is `scriptServicioBBDDHS.R` with one extra line near the top (line 5, the five-minute wait), so from there on its line numbers are one higher.
