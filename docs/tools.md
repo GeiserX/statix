@@ -1,5 +1,5 @@
 ---
-title: "VPS hosting, uptime monitoring, and discounts for StatiX"
+title: "VPS hosting, uptime monitoring, and discounts for ISPs"
 description: "Recommended VPS and managed hosting for running the Shiny dashboard and MongoDB, uptime alerts and status pages, companion projects, and ways to support."
 ---
 
