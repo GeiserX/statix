@@ -1,3 +1,8 @@
+---
+title: "Read the five dashboard tabs, date pickers, and user search"
+description: "Guide to the Spanish UI tabs: PPPoE sessions, users by service, upstream traffic limits, HotSpot counts, user history search, and auto-reset date pickers."
+---
+
 # Usage
 
 The app's labels are in Spanish; this page gives each one with its meaning. Open the app at the address it was started on, <http://127.0.0.1:8081> with the shipped start script. Every chart redraws itself every five minutes; there is nothing to refresh.

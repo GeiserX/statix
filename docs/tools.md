@@ -1,3 +1,8 @@
+---
+title: "VPS hosting, uptime monitoring, and discounts for ISPs"
+description: "Recommended VPS and managed hosting for running the Shiny dashboard and MongoDB, uptime alerts and status pages, companion projects, and ways to support."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with StatiX, from a server for the dashboard and its collectors to alerts and a public status page for your network.

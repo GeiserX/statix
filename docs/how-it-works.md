@@ -1,3 +1,8 @@
+---
+title: "Collector loops, MongoDB schema, and security model"
+description: "How the PPPoE, SNMP traffic, and HotSpot collectors populate MongoDB and CSV lists for the Shiny app, plus read-only account and localhost security notes."
+---
+
 # How it works
 
 StatiX has two halves that share nothing but a MongoDB database and two small text files. Collector scripts read the network and write counts into MongoDB; the Shiny app reads MongoDB and draws.

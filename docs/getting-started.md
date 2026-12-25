@@ -1,3 +1,8 @@
+---
+title: "Install R packages, collectors, and start the Shiny app"
+description: "Install CRAN and archived R packages (RMongo, rmongodb, rPython), set up the PPPoE, SNMP traffic, and HotSpot collectors, and start the app on port 8081."
+---
+
 # Getting started
 
 StatiX is a Shiny app and three collector scripts, written in 2015 and 2016 for one ISP's network. There is no package or image: you copy the repository onto a Linux server that can reach your RADIUS database and your routers, put your own values into the scripts, start the collectors for the tabs you want, and then start the app.

@@ -1,3 +1,8 @@
+---
+title: "Fix blank charts, SNMPv1/v2c, RouterOS login, and R errors"
+description: "Diagnose hidden Shiny errors, missing CSV lists, SNMP 64-bit counters, traffic spikes, RouterOS 6.43+ login changes, and archived R package installs."
+---
+
 # Troubleshooting
 
 Start with the console. The app prints the selection and the time on every redraw, and each collector prints `ERROR :` and the reason when a pass fails. When they run from the `AtStartup*.sh` scripts, send that output to a log file (see [Getting started](getting-started.md#start-everything-at-boot)).
